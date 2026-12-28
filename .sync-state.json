@@ -40,6 +40,8 @@
   "qemu-emulation": "219d781a0565122895f7259e63b48904961f9eb8",
   "rapid-prototyping": "9cc981a8a633318509ff5428fe98632e3a19a297",
   "regex-crafting": "f6ff4c5ab324fcdbba6762cfd9e3de2a58ae96dd",
+  "security-research": "2e55ef2412e0c34046afda9a40616cd83e9cd9f3",
+  "security-review": "beea4dacce45218b3a096e07ed94cfc85252d322",
   "session-handoff": "6ecce3b3a80cccc29ee7d5ce5822f0959e219759",
   "shell-productivity": "0216696d345f79f70e4d3e2fa336a8000b15780c",
   "subagent-delegation": "7131c2a13bf7d5c2d70d5bb9bfd338eba3412062",

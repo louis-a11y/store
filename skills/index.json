@@ -282,6 +282,20 @@
       ]
     },
     {
+      "name": "security-research",
+      "version": "2e55ef2412",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "security-review",
+      "version": "beea4dacce",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
       "name": "session-handoff",
       "version": "6ecce3b3a8",
       "files": [
